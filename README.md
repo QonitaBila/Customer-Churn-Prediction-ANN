@@ -2,17 +2,34 @@
 
 ## Project Overview
 
-ChurnSense AI is an interactive web application designed to predict customer churn using an Artificial Neural Network (ANN) model.
+ChurnSense AI is an interactive web application developed to predict customer churn using an Artificial Neural Network (ANN) model.
 
-This project aims to identify customers who are likely to discontinue their subscription and provide insights to support customer retention strategies.
+This project aims to identify customers who are likely to discontinue their subscriptions and provide data-driven insights to support customer retention strategies.
+
+## Application Preview
+
+### 1. Login Page
+
+![Login Page](gambar 1.png)
+
+### 2. Registration Page
+
+![Registration Page](gambar 2.png)
+
+### 3. Customer Churn Dashboard
+
+![Dashboard](gambar 3.png)
 
 ## Key Features
 
-- Customer churn prediction using ANN.
+- Customer churn prediction using Artificial Neural Network (ANN).
 - Interactive web application built with Streamlit.
 - Customer data analysis and visualization.
 - Model performance evaluation.
+- Feature importance analysis.
+- Customer risk segmentation.
 - Customer retention recommendations.
+- User authentication (Login and Registration).
 
 ## Technologies Used
 
@@ -27,6 +44,8 @@ This project aims to identify customers who are likely to discontinue their subs
 
 ## Model Performance
 
+The ANN model is evaluated using the following metrics:
+
 | Evaluation Metric | Score |
 |---|---:|
 | Accuracy | 74.27% |
@@ -37,6 +56,7 @@ This project aims to identify customers who are likely to discontinue their subs
 ```text
 Customer-Churn-Prediction-ANN/
 ├── .streamlit/
+│   └── config.toml
 ├── app.py
 ├── model_churn.keras
 ├── scaler.pkl
@@ -49,7 +69,7 @@ Customer-Churn-Prediction-ANN/
 
 ## Deployment
 
-The application is developed using Streamlit and is intended for deployment through Streamlit Community Cloud.
+The application is developed using Streamlit and is intended to be deployed through Streamlit Community Cloud.
 
 ## Author
 
