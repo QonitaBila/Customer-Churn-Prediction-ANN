@@ -1,0 +1,20 @@
+{
+  "nabila": {
+    "name": "Qonita Nashifa Anabila",
+    "role": "Pengguna",
+    "salt": "d6c09391edbf7db17f321b65e7621953",
+    "hash": "7de0a5f2062e87db42230c18b015b744123e354c26e41ad876242210617f5735"
+  },
+  "nashifa": {
+    "name": "Qonita Nashifa Anabila",
+    "role": "Pengguna",
+    "salt": "cc9d298dd1aa1e1196294d58ea4994eb",
+    "hash": "06b0a8c37db0558ca5077245102141e89b37c3eb0344fdee76d53c7b5ad6bbd5"
+  },
+  "anabila": {
+    "name": "Qonita Nashifa Anabila",
+    "role": "Pengguna",
+    "salt": "69b09e3aa52902b86967a005da7e8898",
+    "hash": "1fab1cdb19869c89a52fbc963db14cd15e4858ac92361c60a14746edd32e5df8"
+  }
+}
