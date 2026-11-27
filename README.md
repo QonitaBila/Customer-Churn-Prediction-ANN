@@ -10,15 +10,15 @@ This project aims to identify customers who are likely to discontinue their subs
 
 ### 1. Login Page
 
-![Halaman Login](gambar%201.png)
+<img src="./gambar%201.png" width="700">
 
 ### 2. Registration Page
 
-![Halaman Pendaftaran](gambar%202.png)
+<img src="./gambar%202.png" width="700">
 
 ### 3. Customer Churn Dashboard
 
-![Dashboard](gambar%203.png)
+<img src="./gambar%203.png" width="700">
 
 ## Key Features
 
